@@ -1,1 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    font-family: "Montserrat", sans-serif;
+   
+    /* font-family: "PT Sans", sans-serif; */
+    /* font-family: "DM Sans", sans-serif; */
+}
+
+
+header {
+   height: 3em;
+   color: #011F3A;
+   display: flex;
+   align-items: center;
+   padding: 0 4em;
+   justify-content: space-between;
+   position: relative;
+}
+.logo img,
+.profile-icom img {
+   height: 3.5em;
+   display: block;  
+}
+.menu-elements {
+   display: flex;
+   gap: 24px;
+   color: #011F3A;
+   font-size: 14px;
+   align-items: center;
+   font-weight: 400;
+   justify-content: flex-end;
+   text-transform: uppercase;
+   list-style: none;
+   position: absolute;
+   top: 60%;
+   left: 64%;
+   transform: translate(-50%, -50%);}
+
+
+
+
+.btn-main1 {
+    background: white;
+    color: black;
+    font-weight: bold;
+    width: fit-content;
+    height: 4em;
+    padding: 0 2em;
+    display: flex; /* Чтобы правильно указать border-radius, нужно заранее знать точную высоту кнопки. Поэтому высота указана точно в 4em, а display-flex используется чтобы без вертикальных отступов выровнять текст по центру кнопки по вертикали */
+    align-items: center;
+    border-radius: 2em;
+    user-select: none;
+    border: 1px solid;
+    cursor: pointer;
+}
+
+
+
+
+.menu-item {
+   cursor: pointer;
+}
+.menu-item.selected {
+   text-decoration: underline;
+   text-underline-offset: 4px;
+}
+
+
+
+
+.start {
+    background-color: #FFF2DE;
+    padding: 5px;
+}
+
+
+
+
+.projects .main-section{
+    display: flex;
+    gap: 48px;
+    padding: 64px 64px;
+}
+.projects .main-section .row-item img{
+    width: 100%;
+}
+
+
+.projects .main-section .row-item{
+    border: 1px solid #763A0B;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+
+
+
+.example {
+    color: #763A0B;
+    text-decoration: none;
+    font-family: "PT Sans Caption", sans-serif;
+}
+
+
+
+
+.under{
+    height:25px;
+    background-color:#FFF2DE;
+    display:flex;
+    align-items:center;
+    padding:4em;
+}
+.under .common-logo{
+    text-align:center;
+}
+
+
+
+
+.under .common-logo img {
+  display: block;
+  width: 100%;
+}
+.under .outline{
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 12px 36px
+}
+
+
+
+
+.under .center{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 3em;
+}
+
+
+
+
+.under_right{
+    display:flex;
+    flex-direction:column;
+    align-items: flex-end;
+    width:60%
+
+
+
+
+}
+.alignment{
+    display:flex;
+    align-items:center;
+    gap:0.5em;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #111111;
+  background-color: #ffffff;
+}
+
+
+
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+
+
+/* Верхняя бежевая полоса с заголовком */
+.features__header {
+  background-color: #fff2df;
+  padding: 28px 0;
+}
+
+
+
+
+.features__title {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+
+
+
+/* Основная область с карточками */
+.features__body {
+  padding: 48px 0 60px;
+
+
+
+
+}
+
+
+
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+
+
+
+.feature-card {
+  background-color: #fff2df;
+  border-radius: 16px;
+  padding: 28px 26px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+
+
+
+.feature-card__icon {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+
+
+
+.feature-card__title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+
+
+
+.feature-card__text {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #222222;
+}
+
+
+
+
+.feature-card__text strong {
+  font-weight: 700;
+}
+
+
+
+
+/* Адаптация под мобильные устройства */
+@media (max-width: 900px) {
+  .features__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+
+
+
+.name{
+    background-color:#FFF2DE;
+    width:1506px;
+    height:10vh;
+     text-align: center;
+
+   
+}
+.grid{
+  text-align: center;
+     width: 100%;
+  display: grid;
+  /* Делим сетку на 3 равные колонки и 2 равные строки */
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas:
+    "a b c"
+    "d e e";
+  background: black;
+  gap: 1px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+}
+.steps-cell-1 { grid-area: a; }
+.steps-cell-2 { grid-area: b; }
+.steps-cell-3 { grid-area: c; }
+.steps-cell-4 { grid-area: d; }
+.steps-cell-5 { grid-area: e; }
+
+
+
+
+.steps-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat(2, 1fr);
+grid-template-areas:
+"a b c"
+"d e e"; /* Буква e занимает две последние ячейки */
+background: black;
+gap: 1px;
+border: 1px solid black;
+}
+
+
+
+
+.steps-cell {
+background: white; /* Обязательно, иначе просвечивает черный фон сетки */
+padding: 20px;
+}
+
+
+
+
+#steps-cell-1 { grid-area: a; }
+#steps-cell-2 { grid-area: b; }
+#steps-cell-3 { grid-area: c; }
+#steps-cell-4 { grid-area: d; }
+#steps-cell-5 { grid-area: e; }
+
+
 
